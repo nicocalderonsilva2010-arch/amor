@@ -1289,6 +1289,17 @@ function updateLoveCounter(){
 updateLoveCounter();
 setInterval(updateLoveCounter, 30000);
 
+// Aviso visible cuando alguien abre la versiÃ³n navideÃ±a de la pÃ¡gina.
+const updateNotice = document.getElementById("updateNotice");
+const closeUpdateNotice = document.getElementById("closeUpdateNotice");
+
+if(updateNotice){
+    window.setTimeout(()=> updateNotice.classList.add("show"), 700);
+    window.setTimeout(()=> updateNotice.classList.remove("show"), 7500);
+}
+
+closeUpdateNotice?.addEventListener("click", ()=> updateNotice?.classList.remove("show"));
+
 
 
 /*==================================================

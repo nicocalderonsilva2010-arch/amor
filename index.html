@@ -42,6 +42,18 @@
     <!-- Corazones -->
     <div id="hearts"></div>
 
+    <!-- Detalles navideños -->
+    <div class="christmas-lights" aria-hidden="true"></div>
+    <div class="christmas-snow" aria-hidden="true"></div>
+    <aside id="updateNotice" class="update-notice" role="status" aria-live="polite">
+        <span class="update-notice-icon" aria-hidden="true">🎄</span>
+        <div>
+            <strong>Página actualizada</strong>
+            <p>Un detalle navideño para ti ❤️</p>
+        </div>
+        <button id="closeUpdateNotice" type="button" aria-label="Cerrar aviso">×</button>
+    </aside>
+
     <!-- Aplicación -->
     <main class="app">
             <!-- ================================= -->
@@ -184,6 +196,8 @@
                     </button>
 
                 </div>
+
+                <p class="password-hint">Para desbloquear la página, escribe <strong>4 de mayo</strong> ❤️</p>
 
                 <p id="unlockMessage" class="unlock-message" aria-live="polite"></p>
 
